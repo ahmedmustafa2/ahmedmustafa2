@@ -8,6 +8,6 @@
 | [saas-cohort-sql](https://github.com/ahmedmustafa2/saas-cohort-sql) | Diagnosing net revenue slowdown across logo churn, contraction, and segment payback | SQL, Python | 1 min |
 
 ### Background
-- M&A and private equity investing at Jefferies, TPG Capital, and BDT & MSD Partners.
-- First strategic finance hire at Courtyard.io (Series A).
-- Stanford University, B.A. Human Biology.
+- Private equity investing at TPG Capital, BDT & MSD Partners, and M&A at Jefferies.
+- First strategic finance hire at Courtyard.io (Series A tech startup).
+- Stanford University, B.S. Human Biology.
